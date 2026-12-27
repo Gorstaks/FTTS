@@ -1,13 +1,10 @@
-# Football Tactics Test Sim (FTTS)
+# Football Tactics Test Sim
 
-A 2D football tactics previewer. Pick a **formation**, **fluidity** and **mentality**
-for two teams (hotseat), assign each player a **role** and **duty**, and the engine
-lays out both sides on a pitch and shows every player's on-pitch responsibility —
-computed strictly from a fixed tactics guide (rules 1–7 plus the full
-fluidity × mentality × role responsibility tables).
+Choose two formations on one screen and see where the players line up. Change a player's role or duty, then adjust mentality and fluidity to see how the instructions change.
 
-It's a decision aid: test what you have in mind before a real match and see how a
-shape and mentality resolve into individual instructions.
+FTTS uses a fixed set of tactics tables. It can show that a choice gives a player a different responsibility. It cannot tell you whether that player will carry it out or which team will win.
+
+[Play](#play) · [How the rules work](#how-it-works)
 
 ## Play
 
@@ -63,3 +60,9 @@ sampling of responsibility lookups against the guide).
 ## License
 
 MIT
+
+## Legal disclaimer
+
+This simulator illustrates a model of football tactics. Its results cannot predict match outcomes or guarantee that a formation will work in a real game.
+
+This project is provided as is. To the extent permitted by law, the authors and contributors disclaim warranties and liability for harm arising from its use. This notice does not change any applicable license or limit rights that the law protects.
