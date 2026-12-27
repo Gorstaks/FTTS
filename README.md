@@ -6,6 +6,20 @@ FTTS uses a fixed set of tactics tables. It can show that a choice gives a playe
 
 [Play](#play) · [How the rules work](#how-it-works)
 
+## Install
+
+Download the latest version from [GitHub Releases](https://github.com/Gorstaks/FTTS/releases/latest), or install it with a package manager.
+
+```powershell
+# Scoop
+scoop bucket add gorstaks https://github.com/Gorstaks/scoop-bucket
+scoop install gorstaks/ftts
+```
+
+After installing, open **Football Tactics Test Sim** from the Start menu.
+
+Update with `scoop update gorstaks/ftts`.
+
 ## Play
 
 Hosted on GitHub Pages: **https://gorstak-zadar.github.io/FTTS/**
