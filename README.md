@@ -8,17 +8,20 @@ FTTS uses a fixed set of tactics tables. It can show that a choice gives a playe
 
 ## Install
 
-Download the latest version from [GitHub Releases](https://github.com/Gorstaks/FTTS/releases/latest), or install it with a package manager.
+Download the latest version from [GitHub Releases](https://github.com/Gorstaks/FTTS/releases/latest).
+
+To install with Scoop on Windows, run these commands in PowerShell. Add the Gorstaks bucket once per Windows account, then run the install command.
+
+**Scoop**
 
 ```powershell
-# Scoop
 scoop bucket add gorstaks https://github.com/Gorstaks/scoop-bucket
 scoop install gorstaks/ftts
 ```
 
-After installing, open **Football Tactics Test Sim** from the Start menu.
-
 Update with `scoop update gorstaks/ftts`.
+
+After installing, open **Football Tactics Test Sim** from the Start menu.
 
 ## Play
 
